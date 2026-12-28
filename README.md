@@ -38,6 +38,12 @@ single-precision host, build with `--no-default-features`.
 
 ## Build and run
 
+```sh
+tools/build.sh --out build
+```
+
+This writes the ELF with a list of the commits it was built against and the licences of what is linked into it. It finds `contract-runtime-guest` and `repository-riscv64-sysroot` through `GUEST_RUNTIME_ROOT` and `RISCV64_SYSROOT`, or under `WEFT_ROOT`, the goal manifest's workspace. It reads the engine from the sibling checkout `../solidcraft`.
+
 Build inside the goal-manifest workspace so the engine sibling and the RISC-V
 sysroot are checked out (this is how the manifest's build gate runs it):
 
@@ -68,7 +74,7 @@ print(r)
 
 ## Status
 
-The `guest` workflow builds the ELF and compares its translated and interpreted runs.
+The `guest` workflow builds the ELF. Its `bintr` job is a placeholder that compares nothing yet, and no ELF is released.
 
 ## Licence
 
