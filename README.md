@@ -66,6 +66,10 @@ print(r)
   libc memory/string functions wrapped).
 - `.github/workflows/guest.yml` — CI (builds the guest on Ubuntu runners).
 
+## Status
+
+The `guest` workflow builds the ELF and compares its translated and interpreted runs.
+
 ## Licence
 
 Apache-2.0 (see `LICENSE`).

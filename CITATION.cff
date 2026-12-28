@@ -9,6 +9,7 @@ type: software
 authors:
   - name: V-Sekai-fire
 license: Apache-2.0
+repository-code: https://github.com/V-Sekai-fire/interactor-solidcraft-guest
 references:
   - type: software
     title: SolidCraft
